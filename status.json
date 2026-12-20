@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-20T06:59:05.266Z",
+  "updated": "2026-12-20T13:11:11.190Z",
   "source": "github-actions",
-  "cost_ms": 2647,
+  "cost_ms": 3346,
   "targets": {
     "main": {
       "state": "blocked",
       "status": 403,
-      "ms": 895,
+      "ms": 887,
       "note": "被拦截"
     },
     "backup": {
       "state": "blocked",
       "status": 403,
-      "ms": 684,
+      "ms": 1570,
       "note": "被拦截"
     },
     "tg": {
       "state": "ok",
       "status": 200,
-      "ms": 723,
+      "ms": 1125,
       "note": ""
     },
     "status": {
       "state": "ok",
       "status": 200,
-      "ms": 522,
+      "ms": 889,
       "note": ""
     }
   }
