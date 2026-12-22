@@ -1,1 +1,1 @@
-window.__PROBE_STATUS__ = {"updated":"2026-12-22T19:08:32.345Z","source":"github-actions","cost_ms":2204,"targets":{"main":{"state":"ok","status":200,"ms":1985,"note":""},"backup":{"state":"ok","status":200,"ms":1746,"note":""},"tg":{"state":"ok","status":200,"ms":2171,"note":""},"status":{"state":"ok","status":200,"ms":596,"note":""}}};
+
