@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-22T22:53:09.086Z",
+  "updated": "2026-12-23T03:12:33.929Z",
   "source": "github-actions",
-  "cost_ms": 2854,
+  "cost_ms": 1708,
   "targets": {
     "main": {
       "state": "ok",
       "status": 200,
-      "ms": 2854,
+      "ms": 1707,
       "note": ""
     },
     "backup": {
       "state": "ok",
       "status": 200,
-      "ms": 2078,
+      "ms": 1540,
       "note": ""
     },
     "tg": {
       "state": "ok",
       "status": 200,
-      "ms": 946,
+      "ms": 941,
       "note": ""
     },
     "status": {
       "state": "ok",
       "status": 200,
-      "ms": 743,
+      "ms": 602,
       "note": ""
     }
   }
